@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light"
+    android:fitsSystemWindows="true"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="+ নতুন User যোগ করুন (Admin)"
+            android:textColor="@color/magenta_primary"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etUserName"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_search_box"
+            android:hint="User Name (গ্রাহকের নাম)"
+            android:paddingHorizontal="14dp" />
+
+        <EditText
+            android:id="@+id/etMobile"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_search_box"
+            android:hint="Mobile Number (মোবাইল নম্বর)"
+            android:inputType="phone"
+            android:paddingHorizontal="14dp" />
+
+        <EditText
+            android:id="@+id/etLendenAmount"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_search_box"
+            android:hint="Lenden Amount ৳ (ধার/লেনদেন)"
+            android:inputType="numberDecimal"
+            android:paddingHorizontal="14dp" />
+
+        <EditText
+            android:id="@+id/etUserNote"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_search_box"
+            android:hint="Note (যেমন: নতুন ধার / দোকান বাকি)"
+            android:paddingHorizontal="14dp" />
+
+        <EditText
+            android:id="@+id/etDueDate"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_search_box"
+            android:hint="বাকি আদায়ের তারিখ (YYYY-MM-DD, ঐচ্ছিক)"
+            android:paddingHorizontal="14dp" />
+
+        <Spinner
+            android:id="@+id/spMethod"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_search_box" />
+
+        <Button
+            android:id="@+id/btnSaveUser"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@color/magenta_primary"
+            android:text="Hold to Confirm &amp; Save User"
+            android:textColor="@color/card_white" />
+    </LinearLayout>
+</ScrollView>
