@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/receiptRootView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/card_white"
+    android:orientation="vertical">
+
+    <!-- Method-Colored Header -->
+    <LinearLayout
+        android:id="@+id/receiptHeaderLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/magenta_primary"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:id="@+id/tvReceiptMethodTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="bKash"
+            android:textColor="@color/card_white"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_pill_rate"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="4dp"
+            android:text="Successful"
+            android:textColor="@color/card_white"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tvReceiptAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="৳30"
+            android:textColor="@color/card_white"
+            android:textSize="34sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvReceiptSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Payment Received"
+            android:textColor="#FFE4F0"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Details Body -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="8dp" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="User" android:textColor="@color/text_muted" android:textSize="14sp" />
+            <TextView android:id="@+id/tvReceiptUser" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="User" android:textColor="@color/text_dark" android:textSize="15sp" android:textStyle="bold" />
+        </LinearLayout>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F3F4F6" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="8dp" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Mobile" android:textColor="@color/text_muted" android:textSize="14sp" />
+            <TextView android:id="@+id/tvReceiptMobile" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="01700000000" android:textColor="@color/text_dark" android:textSize="15sp" android:textStyle="bold" />
+        </LinearLayout>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F3F4F6" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="8dp" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Date" android:textColor="@color/text_muted" android:textSize="14sp" />
+            <TextView android:id="@+id/tvReceiptDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2026-12-17" android:textColor="@color/text_dark" android:textSize="15sp" android:textStyle="bold" />
+        </LinearLayout>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F3F4F6" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="8dp" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Method" android:textColor="@color/text_muted" android:textSize="14sp" />
+            <TextView android:id="@+id/tvReceiptMethod" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="bKash" android:textColor="@color/text_dark" android:textSize="15sp" android:textStyle="bold" />
+        </LinearLayout>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F3F4F6" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="8dp" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Note" android:textColor="@color/text_muted" android:textSize="14sp" />
+            <TextView android:id="@+id/tvReceiptNote" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="টাকা জমা" android:textColor="@color/text_dark" android:textSize="15sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Copyable TrxID Box -->
+        <TextView
+            android:id="@+id/tvReceiptTrxId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_trx_box"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="TrxID: BK83477739 (Tap to Copy)"
+            android:textColor="@color/text_dark"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Action Row: PNG, PDF, Call -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnReceiptPng"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/live_green"
+                android:text="PNG"
+                android:textColor="@color/card_white"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnReceiptPdf"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginHorizontal="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/navy_admin"
+                android:text="PDF"
+                android:textColor="@color/card_white"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnReceiptCall"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/edit_amber"
+                android:text="Call"
+                android:textColor="@color/card_white"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnReceiptClose"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/magenta_primary"
+            android:text="Close"
+            android:textColor="@color/card_white"
+            android:textSize="15sp" />
+    </LinearLayout>
+</LinearLayout>
